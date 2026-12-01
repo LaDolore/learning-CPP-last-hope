@@ -1,0 +1,24 @@
+#include <iostream>
+
+// II. Compound types.
+//
+// 2.1. Pointers.
+
+// & - Унарный амперсант, возвращает адрес ячейки памяти где хранится переменная
+// * - Унарная звёздочка, возвращает значение лежащие под указателем
+int main() {
+
+	int x = 0, y = 0;
+ 	std::cout << &x << std::endl; // &: T -> T*       - Address (взятие адреса)
+
+	int* p = &x; // int* - тип переменной (указатель на переменную типа int). p - Pointer
+
+	std::cout << *p << std::endl; // *: T* -> T       - Dereference (разыменование)
+	
+	std::cout << p << std::endl;
+	p = p + 1; // +: (T*, int) -> T* // алгебра указателей, при прибавлении '1', адрес сместится на 4 байта так как указатель имеет тип int
+	std::cout << p << std::endl;
+
+	std::cout << sizeof(size_t) << std::endl;
+	std::cout << sizeof(int) << std::endl;
+}
