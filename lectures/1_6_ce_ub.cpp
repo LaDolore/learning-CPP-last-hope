@@ -1,4 +1,5 @@
 #include <iostream>
+
 #include <vector>
 //1.6. Compile-time errors, runtime errors and undefined behaviour.
 //Типы ошибок: 1 - лексические
@@ -28,5 +29,12 @@ int main() {
 	//Aborted
 //	std::vector<int> v(10);
 //	v.at(10) = 1;
-	
+
+	//UB при компиляции -O2
+//	for (int i = 0; i < 300; ++i) {
+//		std::cout << i << ' ' << i*12345678 << std::endl;
+//	}
+
+
+
 }
