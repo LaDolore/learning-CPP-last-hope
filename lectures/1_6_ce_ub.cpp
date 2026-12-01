@@ -1,4 +1,5 @@
 #include <iostream>
+
 #include <vector>
 //1.6. Compile-time errors, runtime errors and undefined behaviour.
 //Типы ошибок: 1 - лексические
@@ -32,4 +33,9 @@ int main() {
     //Undefined Behaviour (UB)
 //    int x;
 //    std::cout << x << std::endl;
+
+	//UB при компиляции -O2
+//	for (int i = 0; i < 300; ++i) {
+//		std::cout << i << ' ' << i*12345678 << std::endl;
+//	}
 }
