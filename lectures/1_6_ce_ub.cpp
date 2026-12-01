@@ -28,5 +28,8 @@ int main() {
 	//Aborted
 //	std::vector<int> v(10);
 //	v.at(10) = 1;
-	
+
+    //Undefined Behaviour (UB)
+//    int x;
+//    std::cout << x << std::endl;
 }
