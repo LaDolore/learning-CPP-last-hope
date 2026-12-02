@@ -1,4 +1,5 @@
 #include <iostream>
+#include <vector>
 
 // II. Compound types.
 //
@@ -19,6 +20,12 @@ int main() {
 	p = p + 1; // +: (T*, int) -> T* // алгебра указателей, при прибавлении '1', адрес сместится на 4 байта так как указатель имеет тип int
 	std::cout << p << std::endl;
 
-	std::cout << sizeof(size_t) << std::endl;
-	std::cout << sizeof(int) << std::endl;
+	std::vector<int> v = {1, 2, 3, 4, 5};
+
+	int step = 0;
+
+	std::cin >> step;
+
+	int* vp = &v[0];
+	std::cout << *(vp + step) << std::endl;
 }
