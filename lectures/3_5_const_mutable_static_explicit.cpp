@@ -1,15 +1,18 @@
 #include <iostream>
 
+int x = 2;
+
 struct S {
-	void f() const {
-		std::cout << "Hello world!" << std::endl;
+	int& r = ::x;
+	int& f(int y) const {
+		r = y;
+		return r;
 	}
 
 };
 
 
 int main() {
-
 	const S s;
-	s.f();
+	std::cout << s.f(8) << std::endl;
 }
