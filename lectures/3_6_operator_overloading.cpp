@@ -13,6 +13,10 @@ struct Complex {
 	// Three-way comparison (since C++20)
 	//std::weak_ordering operator<=>(const Complex& other) const = default;
 	bool operator==(const Complex& other) const = default;
+	std::weak_ordering operator<=>(const char* other) const = {
+        return std::weak_ordering::equivalent;
+    }
+
 	Complex& operator+=(const Complex& other) {
 		re += other.re;
 		im += other.im;
@@ -70,6 +74,26 @@ bool operator ==(const Complex& a, const Complex& b) {
 	return !(a < b) && !(a > b);
 }
 
+
+struct UserId {
+    int value = 0;
+
+    UserId& operator++() {
+        ++value;
+        return *this;
+    }
+    UserId operator++(int) {
+        UserId copy = *this;
+        ++value;
+        return copy;
+    }    
+};
+
+struct Greater {
+    bool operator()(int x, int y) const {
+        return x > y;
+    }
+};
 
 int main() {
 	const Complex a{1, 1};
