@@ -11,6 +11,16 @@ struct S {
 
 };
 
+struct Latitude {
+    double value;
+    explicit Latitude(double value) : value(value) {} 
+};
+
+struct Longitude {
+    double value;
+    explicit Longitude(double value) : value(value) {}
+
+}
 
 int main() {
 	const S s;
