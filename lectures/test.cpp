@@ -6,7 +6,9 @@ struct S {
 	int c = 5;
 };
 
-
+void increment(long long& x) {
+    ++x;
+}
 
 int main() {
 	int8_t a = 128;
@@ -19,6 +21,8 @@ int main() {
 	S s2;
 	std::cout << "s2.a address = " << &s2.a << std::endl;
 	std::cout << "s2.b address = " << &s2.b << std::endl;
-	std::cout << "s2.c address = " << &s2.c << std::endl;
+    std::cout << "s2.c address = " << &s2.c << std::endl;
+    
+    int x = 5;
+    increment(x);
 }
-
