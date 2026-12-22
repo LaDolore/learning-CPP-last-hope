@@ -4,21 +4,24 @@
 
 // 4.2. Visability and accessibility of fields and methods
 
-struct Base {
-    int x;
-    void f(int) {
-        std::cout << 1 << std::endl;
-    }
+struct Granny {
+    int x = 3;
 };
 
-struct Derived: Base {
-    int y;
-    void f(double) {
-        std::cout << 2 << std::endl;
-    }
+struct Mom: private Granny{
+	int x = 2;
+};
+
+struct Son: Mom {
+	int x = 1;
+	void f(::Granny& g) {
+		std::cout << g.x << std::endl;
+	}	
 };
 
 int main() {
-    Derived d; 
-    d.f(0);
+//	Son s;
+//	std::cout << s.x;
+//	std::cout << s.Mom::x;
+//	std::cout << s.Mom::Granny::x;
 } 
