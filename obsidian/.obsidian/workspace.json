@@ -43,7 +43,10 @@
               "state": {
                 "file": "19. Множественное и виртуальное наследование.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "19. Множественное и виртуальное наследование"
@@ -112,7 +115,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 245.69296264648438
+    "width": 200
   },
   "right": {
     "id": "5ab3f514ceccaee6",
@@ -217,8 +220,11 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "880c40d1bcf2f328",
+  "active": "99e321ef5ed68bea",
   "lastOpenFiles": [
+    "Pasted image 20261224092542.png",
+    "Pasted image 20261224090912.png",
+    "Pasted image 20261224083928.png",
     "Images for lectures/Pasted image 20261223104158.png",
     "Images for lectures/Pasted image 20261223104058.png",
     "19. Множественное и виртуальное наследование.md",
@@ -228,9 +234,6 @@
     "Images for lectures/Pasted image 20261222214600.png",
     "Images for lectures/Pasted image 20261222203351.png",
     "Images for lectures/Pasted image 20261223094600.png",
-    "Images for lectures/Pasted image 20261222204922.png",
-    "Images for lectures/cast-tables-private-dark.png",
-    "Images for lectures/cast-tables-dark.png",
     "06. Указатели.md",
     "17. Указатели на члены. Енумы. Наследование.md",
     "10. Константы. Константные указатели и ссылки.md",
