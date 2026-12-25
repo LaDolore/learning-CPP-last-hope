@@ -43,17 +43,28 @@
               "state": {
                 "file": "19. Множественное и виртуальное наследование.md",
                 "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "source": false
               },
               "icon": "lucide-file",
               "title": "19. Множественное и виртуальное наследование"
             }
+          },
+          {
+            "id": "26fd50871ede85e0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Лекция 20 — виртуальные функции, полиморфизм, абстрактные классы.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Лекция 20 — виртуальные функции, полиморфизм, абстрактные классы"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -115,7 +126,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 245.69296264648438
   },
   "right": {
     "id": "5ab3f514ceccaee6",
@@ -220,35 +231,40 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "99e321ef5ed68bea",
+  "active": "26fd50871ede85e0",
   "lastOpenFiles": [
-    "Pasted image 20261224092542.png",
-    "Pasted image 20261224090912.png",
-    "Pasted image 20261224083928.png",
-    "Images for lectures/Pasted image 20261223104158.png",
-    "Images for lectures/Pasted image 20261223104058.png",
     "19. Множественное и виртуальное наследование.md",
-    "Images for lectures/inaccessible-dark.png",
-    "Images for lectures/Pasted image 20261223104027.png",
-    "Images for lectures/inheritance-layout-dark.png",
-    "Images for lectures/Pasted image 20261222214600.png",
-    "Images for lectures/Pasted image 20261222203351.png",
-    "Images for lectures/Pasted image 20261223094600.png",
-    "06. Указатели.md",
-    "17. Указатели на члены. Енумы. Наследование.md",
-    "10. Константы. Константные указатели и ссылки.md",
-    "14. Деструктор, копирование и присваивание. Правило трёх.md",
-    "13. Конструкторы и списки инициализации.md",
+    "Лекция 20 — виртуальные функции, полиморфизм, абстрактные классы.md",
+    "Images for lectures/lec20-slicing-light.png",
+    "Images for lectures/lec20-slicing-dark.png",
+    "Images for lectures/lec20-poly-light.png",
+    "Images for lectures/lec20-poly-dark.png",
+    "Images for lectures/lec20-graph-light.png",
+    "Images for lectures/lec20-graph-dark.png",
+    "Images for lectures/lec20-dtor-light.png",
+    "Images for lectures/lec20-dtor-dark.png",
+    "Images for lectures/lec20-dispatch-light.png",
+    "Images for lectures/lec20-dispatch-dark.png",
+    "file:/Users/adore/Downloads/Лекция 20 — виртуальные функции, полиморфизм, абстрактные классы(1).md",
+    "file:/Users/adore/Downloads/Лекция 20 — рисунки (пакет)/Лекция 20 — виртуальные функции, полиморфизм, абстрактные классы.md",
+    "file:/Users/adore/Downloads/Лекция 20 — виртуальные функции, полиморфизм, абстрактные классы(2).md",
     "18. Наследование. Видимость и доступы, строение объектов, приведения типов.md",
+    "17. Указатели на члены. Енумы. Наследование.md",
+    "file:/Users/adore/Downloads/Лекция 20 — виртуальные функции, полиморфизм, абстрактные классы.md",
+    "16. Перегрузка операторов. Оператор spaceship.md",
+    "15. Const, mutable, static и explicit в методах классов.md",
+    "14. Деструктор, копирование и присваивание. Правило трёх.md",
+    "11. Приведения типов. Стадии сборки. Санитайзеры.md",
+    "09. Сложные объявления. Ссылки.md",
+    "06. Указатели.md",
+    "10. Константы. Константные указатели и ссылки.md",
+    "13. Конструкторы и списки инициализации.md",
     "04. Выражения и операторы. Управляющие конструкции.md",
     "05. Compile-time errors, runtime errors, undefined behaviour.md",
     "Images for lectures",
     "08. Массивы, функции и указатели на функции.md",
     "18. Наследование видимость и доступы, строение объектов, приведения типов.md",
-    "16. Перегрузка операторов. Оператор spaceship.md",
-    "15. Const, mutable, static и explicit в методах классов.md",
     "17.",
-    "11. Приведения типов. Стадии сборки. Санитайзеры.md",
     "12. Классы и структуры. Модификаторы доступа.md",
     "01. Введение в язык C++. Основные типы и операции над ними.md",
     "03. Объявления и определения, области видимости, пространства имен.md",
